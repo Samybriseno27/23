@@ -1,0 +1,31 @@
+body{
+  font-size: 40px;
+}
+
+div{
+  background: #ededed;
+  padding: 4cm;
+  font-family: sans-serif;
+  border-left: 5px solid #999;
+  font-size: 20px;
+}
+
+h1{
+  margin: 0;
+  font-size: 25px;
+  background: red;
+  height: 50vh;
+  width: 50vw;
+}
+
+span{
+  color: #999;
+  font-size: 16px;
+  font-weight: 100;
+}
+
+p{
+  color: #555;
+  background-color: red;
+  margin: 0;
+}

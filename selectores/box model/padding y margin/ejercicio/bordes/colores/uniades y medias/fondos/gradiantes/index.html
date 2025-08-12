@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ejemplos de Gradientes</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    body {
+      background: linear-gradient(120deg, #4facfe, #00f2fe);
+      color: white;
+      text-align: center;
+      padding: 2rem;
+    }
+    h1 {
+      margin-bottom: 2rem;
+      text-shadow: 0 2px 5px rgba(0,0,0,0.3);
+    }
+    .gradientes {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+    }
+    .caja {
+      height: 200px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      font-size: 1.1rem;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+    /* Gradiente lineal */
+    .grad-lineal {
+      background: linear-gradient(45deg, #ff9a9e, #fad0c4);
+    }
+    /* Gradiente radial */
+    .grad-radial {
+      background: radial-gradient(circle at center, #a1c4fd, #c2e9fb);
+    }
+    /* Gradiente cónico */
+    .grad-conico {
+      background: conic-gradient(from 180deg, #fbc2eb, #a6c1ee, #fbc2eb);
+    }
+    /* Gradiente animado */
+    .grad-animado {
+      background: linear-gradient(270deg, #ffecd2, #fcb69f, #ffecd2);
+      background-size: 600% 600%;
+      animation: moverGradiente 8s ease infinite;
+    }
+    @keyframes moverGradiente {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+  </style>
+</head>
+<body>
+  <h1>Ejemplos de Gradientes CSS</h1>
+  <div class="gradientes">
+    <div class="caja grad-lineal">Lineal</div>
+    <div class="caja grad-radial">Radial</div>
+    <div class="caja grad-conico">Cónico</div>
+    <div class="caja grad-animado">Animado</div>
+  </div>
+</body>
+</html>
